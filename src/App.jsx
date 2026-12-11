@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Instagram, Menu } from "lucide-react";
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Menu } from "lucide-react";
 
 const drinks = [
   { name: "Kopi Susu Kenalan", tag: "HOUSE FAVORITE", price: "Rp 22K", note: "Espresso yang bold bertemu susu creamy dan sentuhan gula aren. Teman paling pas untuk memulai obrolan.", image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1800&q=90", color: "#a86d43" },
@@ -58,6 +58,6 @@ export default function App() {
     </section>
 
     <section className="visit" id="visit"><p className="eyebrow">YOUR NEXT COFFEE BREAK</p><h2>Yuk, <em>kenalan.</em></h2><p>Mampir sebentar. Siapa tahu jadi cerita panjang.</p><a href="https://wa.me/?text=Halo%20Kopi%20Kenalan%2C%20boleh%20minta%20info%20lokasi%20kedai%3F" target="_blank" rel="noreferrer" className="visit-button">HUBUNGI KAMI <ArrowUpRight size={17}/></a></section>
-    <footer><a className="brand footer-brand" href="#home"><span className="brand-mark">K</span><span>KOPI<br/>KENALAN</span></a><span>© 2026 KOPI KENALAN. BREWED WITH HEART.</span><a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram size={19}/></a></footer>
+    <footer><a className="brand footer-brand" href="#home"><span className="brand-mark">K</span><span>KOPI<br/>KENALAN</span></a><span>© 2026 KOPI KENALAN. BREWED WITH HEART.</span><a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><span className="instagram-mark" aria-hidden="true">◎</span></a></footer>
   </main>;
 }
