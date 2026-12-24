@@ -6,7 +6,7 @@ const drinks = [
   { name: "Caramel Latte", tag: "SWEET & SMOOTH", price: "Rp 26K", note: "Perpaduan espresso, steamed milk, dan karamel lembut dengan rasa manis yang seimbang.", image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=1800&q=90", color: "#b88b65" },
   { name: "Americano", tag: "BOLD & SIMPLE", price: "Rp 18K", note: "Espresso dan air, tanpa banyak basa-basi. Bersih, ringan, dan tetap berkarakter.", image: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1800&q=90", color: "#6f4936" },
   { name: "Cappuccino", tag: "CLASSIC COMFORT", price: "Rp 24K", note: "Espresso dengan steamed milk dan foam tebal yang halus. Klasik yang selalu punya cerita.", image: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=1800&q=90", color: "#c39b79" },
-  { name: "手 Brew / Manual Brew", tag: "SLOW MOMENT", price: "Rp 28K", note: "Seduhan manual dengan karakter biji pilihan. Nikmati perlahan, temukan rasa yang berbeda.", image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=90", color: "#8b6047" }
+  { name: "Kopi Hitam", tag: "SLOW MOMENT", price: "Rp 8K", note: "Seduhan manual dengan karakter biji pilihan. Nikmati perlahan, temukan rasa yang berbeda.", image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=90", color: "#8b6047" }
 ];
 
 export default function App() {
